@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "J01",
+    "pais": "Argentina",
+    "codigo_iso": "AR",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J02",
+    "pais": "Brasil",
+    "codigo_iso": "BR",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J03",
+    "pais": "Uruguay",
+    "codigo_iso": "UY",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J04",
+    "pais": "Panama",
+    "codigo_iso": "PA",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J05",
+    "pais": "Islas Cayman",
+    "codigo_iso": "KY",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J06",
+    "pais": "Estados Unidos",
+    "codigo_iso": "US",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J07",
+    "pais": "Suiza",
+    "codigo_iso": "CH",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J08",
+    "pais": "Iran",
+    "codigo_iso": "IR",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J09",
+    "pais": "Corea del Norte",
+    "codigo_iso": "KP",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J10",
+    "pais": "Venezuela",
+    "codigo_iso": "VE",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J11",
+    "pais": "Aruba",
+    "codigo_iso": "AW",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J12",
+    "pais": "Afghanistan",
+    "codigo_iso": "AF",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J13",
+    "pais": "Angola",
+    "codigo_iso": "AO",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J14",
+    "pais": "Anguilla",
+    "codigo_iso": "AI",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J15",
+    "pais": "Åland Islands",
+    "codigo_iso": "AX",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J16",
+    "pais": "Albania",
+    "codigo_iso": "AL",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J17",
+    "pais": "Andorra",
+    "codigo_iso": "AD",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J18",
+    "pais": "United Arab Emirates",
+    "codigo_iso": "AE",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J19",
+    "pais": "Armenia",
+    "codigo_iso": "AM",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J20",
+    "pais": "American Samoa",
+    "codigo_iso": "AS",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J21",
+    "pais": "Antarctica",
+    "codigo_iso": "AQ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J22",
+    "pais": "French Southern Territories",
+    "codigo_iso": "TF",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J23",
+    "pais": "Antigua and Barbuda",
+    "codigo_iso": "AG",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J24",
+    "pais": "Australia",
+    "codigo_iso": "AU",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J25",
+    "pais": "Austria",
+    "codigo_iso": "AT",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J26",
+    "pais": "Azerbaijan",
+    "codigo_iso": "AZ",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J27",
+    "pais": "Burundi",
+    "codigo_iso": "BI",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J28",
+    "pais": "Belgium",
+    "codigo_iso": "BE",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J29",
+    "pais": "Benin",
+    "codigo_iso": "BJ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J30",
+    "pais": "Bonaire, Sint Eustatius and Saba",
+    "codigo_iso": "BQ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J31",
+    "pais": "Burkina Faso",
+    "codigo_iso": "BF",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J32",
+    "pais": "Bangladesh",
+    "codigo_iso": "BD",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J33",
+    "pais": "Bulgaria",
+    "codigo_iso": "BG",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J34",
+    "pais": "Bahrain",
+    "codigo_iso": "BH",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J35",
+    "pais": "Bahamas",
+    "codigo_iso": "BS",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J36",
+    "pais": "Bosnia and Herzegovina",
+    "codigo_iso": "BA",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J37",
+    "pais": "Saint Barthélemy",
+    "codigo_iso": "BL",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J38",
+    "pais": "Belarus",
+    "codigo_iso": "BY",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J39",
+    "pais": "Belize",
+    "codigo_iso": "BZ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J40",
+    "pais": "Bermuda",
+    "codigo_iso": "BM",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J41",
+    "pais": "Bolivia, Plurinational State of",
+    "codigo_iso": "BO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J42",
+    "pais": "Barbados",
+    "codigo_iso": "BB",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J43",
+    "pais": "Brunei Darussalam",
+    "codigo_iso": "BN",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J44",
+    "pais": "Bhutan",
+    "codigo_iso": "BT",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J45",
+    "pais": "Bouvet Island",
+    "codigo_iso": "BV",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J46",
+    "pais": "Botswana",
+    "codigo_iso": "BW",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J47",
+    "pais": "Central African Republic",
+    "codigo_iso": "CF",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J48",
+    "pais": "Canada",
+    "codigo_iso": "CA",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J49",
+    "pais": "Cocos (Keeling) Islands",
+    "codigo_iso": "CC",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J50",
+    "pais": "Chile",
+    "codigo_iso": "CL",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J51",
+    "pais": "China",
+    "codigo_iso": "CN",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J52",
+    "pais": "Côte d'Ivoire",
+    "codigo_iso": "CI",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J53",
+    "pais": "Cameroon",
+    "codigo_iso": "CM",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J54",
+    "pais": "Congo, The Democratic Republic of the",
+    "codigo_iso": "CD",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J55",
+    "pais": "Congo",
+    "codigo_iso": "CG",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J56",
+    "pais": "Cook Islands",
+    "codigo_iso": "CK",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J57",
+    "pais": "Colombia",
+    "codigo_iso": "CO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J58",
+    "pais": "Comoros",
+    "codigo_iso": "KM",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J59",
+    "pais": "Cabo Verde",
+    "codigo_iso": "CV",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J60",
+    "pais": "Costa Rica",
+    "codigo_iso": "CR",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J61",
+    "pais": "Cuba",
+    "codigo_iso": "CU",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J62",
+    "pais": "Curaçao",
+    "codigo_iso": "CW",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J63",
+    "pais": "Christmas Island",
+    "codigo_iso": "CX",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J64",
+    "pais": "Cyprus",
+    "codigo_iso": "CY",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J65",
+    "pais": "Czechia",
+    "codigo_iso": "CZ",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J66",
+    "pais": "Germany",
+    "codigo_iso": "DE",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J67",
+    "pais": "Djibouti",
+    "codigo_iso": "DJ",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J68",
+    "pais": "Dominica",
+    "codigo_iso": "DM",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J69",
+    "pais": "Denmark",
+    "codigo_iso": "DK",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J70",
+    "pais": "Dominican Republic",
+    "codigo_iso": "DO",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J71",
+    "pais": "Algeria",
+    "codigo_iso": "DZ",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J72",
+    "pais": "Ecuador",
+    "codigo_iso": "EC",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J73",
+    "pais": "Egypt",
+    "codigo_iso": "EG",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J74",
+    "pais": "Eritrea",
+    "codigo_iso": "ER",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J75",
+    "pais": "Western Sahara",
+    "codigo_iso": "EH",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J76",
+    "pais": "Spain",
+    "codigo_iso": "ES",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J77",
+    "pais": "Estonia",
+    "codigo_iso": "EE",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J78",
+    "pais": "Ethiopia",
+    "codigo_iso": "ET",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J79",
+    "pais": "Finland",
+    "codigo_iso": "FI",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J80",
+    "pais": "Fiji",
+    "codigo_iso": "FJ",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J81",
+    "pais": "Falkland Islands (Malvinas)",
+    "codigo_iso": "FK",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J82",
+    "pais": "France",
+    "codigo_iso": "FR",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J83",
+    "pais": "Faroe Islands",
+    "codigo_iso": "FO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J84",
+    "pais": "Micronesia, Federated States of",
+    "codigo_iso": "FM",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J85",
+    "pais": "Gabon",
+    "codigo_iso": "GA",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J86",
+    "pais": "United Kingdom",
+    "codigo_iso": "GB",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J87",
+    "pais": "Georgia",
+    "codigo_iso": "GE",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J88",
+    "pais": "Guernsey",
+    "codigo_iso": "GG",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J89",
+    "pais": "Ghana",
+    "codigo_iso": "GH",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J90",
+    "pais": "Gibraltar",
+    "codigo_iso": "GI",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J91",
+    "pais": "Guinea",
+    "codigo_iso": "GN",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J92",
+    "pais": "Guadeloupe",
+    "codigo_iso": "GP",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J93",
+    "pais": "Gambia",
+    "codigo_iso": "GM",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J94",
+    "pais": "Guinea-Bissau",
+    "codigo_iso": "GW",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J95",
+    "pais": "Equatorial Guinea",
+    "codigo_iso": "GQ",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J96",
+    "pais": "Greece",
+    "codigo_iso": "GR",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J97",
+    "pais": "Grenada",
+    "codigo_iso": "GD",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J98",
+    "pais": "Greenland",
+    "codigo_iso": "GL",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J99",
+    "pais": "Guatemala",
+    "codigo_iso": "GT",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J100",
+    "pais": "French Guiana",
+    "codigo_iso": "GF",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J101",
+    "pais": "Guam",
+    "codigo_iso": "GU",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J102",
+    "pais": "Guyana",
+    "codigo_iso": "GY",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J103",
+    "pais": "Hong Kong",
+    "codigo_iso": "HK",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J104",
+    "pais": "Heard Island and McDonald Islands",
+    "codigo_iso": "HM",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J105",
+    "pais": "Honduras",
+    "codigo_iso": "HN",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J106",
+    "pais": "Croatia",
+    "codigo_iso": "HR",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J107",
+    "pais": "Haiti",
+    "codigo_iso": "HT",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J108",
+    "pais": "Hungary",
+    "codigo_iso": "HU",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J109",
+    "pais": "Indonesia",
+    "codigo_iso": "ID",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J110",
+    "pais": "Isle of Man",
+    "codigo_iso": "IM",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J111",
+    "pais": "India",
+    "codigo_iso": "IN",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J112",
+    "pais": "British Indian Ocean Territory",
+    "codigo_iso": "IO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J113",
+    "pais": "Ireland",
+    "codigo_iso": "IE",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J114",
+    "pais": "Iraq",
+    "codigo_iso": "IQ",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J115",
+    "pais": "Iceland",
+    "codigo_iso": "IS",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J116",
+    "pais": "Israel",
+    "codigo_iso": "IL",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J117",
+    "pais": "Italy",
+    "codigo_iso": "IT",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J118",
+    "pais": "Jamaica",
+    "codigo_iso": "JM",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J119",
+    "pais": "Jersey",
+    "codigo_iso": "JE",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J120",
+    "pais": "Jordan",
+    "codigo_iso": "JO",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J121",
+    "pais": "Japan",
+    "codigo_iso": "JP",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J122",
+    "pais": "Kazakhstan",
+    "codigo_iso": "KZ",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J123",
+    "pais": "Kenya",
+    "codigo_iso": "KE",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J124",
+    "pais": "Kyrgyzstan",
+    "codigo_iso": "KG",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J125",
+    "pais": "Cambodia",
+    "codigo_iso": "KH",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J126",
+    "pais": "Kiribati",
+    "codigo_iso": "KI",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J127",
+    "pais": "Saint Kitts and Nevis",
+    "codigo_iso": "KN",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J128",
+    "pais": "Korea, Republic of",
+    "codigo_iso": "KR",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J129",
+    "pais": "Kuwait",
+    "codigo_iso": "KW",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J130",
+    "pais": "Lao People's Democratic Republic",
+    "codigo_iso": "LA",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J131",
+    "pais": "Lebanon",
+    "codigo_iso": "LB",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J132",
+    "pais": "Liberia",
+    "codigo_iso": "LR",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J133",
+    "pais": "Libya",
+    "codigo_iso": "LY",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J134",
+    "pais": "Saint Lucia",
+    "codigo_iso": "LC",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J135",
+    "pais": "Liechtenstein",
+    "codigo_iso": "LI",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J136",
+    "pais": "Sri Lanka",
+    "codigo_iso": "LK",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J137",
+    "pais": "Lesotho",
+    "codigo_iso": "LS",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J138",
+    "pais": "Lithuania",
+    "codigo_iso": "LT",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J139",
+    "pais": "Luxembourg",
+    "codigo_iso": "LU",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J140",
+    "pais": "Latvia",
+    "codigo_iso": "LV",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J141",
+    "pais": "Macao",
+    "codigo_iso": "MO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J142",
+    "pais": "Saint Martin (French part)",
+    "codigo_iso": "MF",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J143",
+    "pais": "Morocco",
+    "codigo_iso": "MA",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J144",
+    "pais": "Monaco",
+    "codigo_iso": "MC",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J145",
+    "pais": "Moldova, Republic of",
+    "codigo_iso": "MD",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J146",
+    "pais": "Madagascar",
+    "codigo_iso": "MG",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J147",
+    "pais": "Maldives",
+    "codigo_iso": "MV",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J148",
+    "pais": "Mexico",
+    "codigo_iso": "MX",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J149",
+    "pais": "Marshall Islands",
+    "codigo_iso": "MH",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J150",
+    "pais": "North Macedonia",
+    "codigo_iso": "MK",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J151",
+    "pais": "Mali",
+    "codigo_iso": "ML",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J152",
+    "pais": "Malta",
+    "codigo_iso": "MT",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J153",
+    "pais": "Myanmar",
+    "codigo_iso": "MM",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J154",
+    "pais": "Montenegro",
+    "codigo_iso": "ME",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J155",
+    "pais": "Mongolia",
+    "codigo_iso": "MN",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J156",
+    "pais": "Northern Mariana Islands",
+    "codigo_iso": "MP",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J157",
+    "pais": "Mozambique",
+    "codigo_iso": "MZ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J158",
+    "pais": "Mauritania",
+    "codigo_iso": "MR",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J159",
+    "pais": "Montserrat",
+    "codigo_iso": "MS",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J160",
+    "pais": "Martinique",
+    "codigo_iso": "MQ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J161",
+    "pais": "Mauritius",
+    "codigo_iso": "MU",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J162",
+    "pais": "Malawi",
+    "codigo_iso": "MW",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J163",
+    "pais": "Malaysia",
+    "codigo_iso": "MY",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J164",
+    "pais": "Mayotte",
+    "codigo_iso": "YT",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J165",
+    "pais": "Namibia",
+    "codigo_iso": "NA",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J166",
+    "pais": "New Caledonia",
+    "codigo_iso": "NC",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J167",
+    "pais": "Niger",
+    "codigo_iso": "NE",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J168",
+    "pais": "Norfolk Island",
+    "codigo_iso": "NF",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J169",
+    "pais": "Nigeria",
+    "codigo_iso": "NG",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J170",
+    "pais": "Nicaragua",
+    "codigo_iso": "NI",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J171",
+    "pais": "Niue",
+    "codigo_iso": "NU",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J172",
+    "pais": "Netherlands",
+    "codigo_iso": "NL",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J173",
+    "pais": "Norway",
+    "codigo_iso": "NO",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J174",
+    "pais": "Nepal",
+    "codigo_iso": "NP",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J175",
+    "pais": "Nauru",
+    "codigo_iso": "NR",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J176",
+    "pais": "New Zealand",
+    "codigo_iso": "NZ",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J177",
+    "pais": "Oman",
+    "codigo_iso": "OM",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J178",
+    "pais": "Pakistan",
+    "codigo_iso": "PK",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J179",
+    "pais": "Pitcairn",
+    "codigo_iso": "PN",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J180",
+    "pais": "Peru",
+    "codigo_iso": "PE",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J181",
+    "pais": "Philippines",
+    "codigo_iso": "PH",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J182",
+    "pais": "Palau",
+    "codigo_iso": "PW",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J183",
+    "pais": "Papua New Guinea",
+    "codigo_iso": "PG",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J184",
+    "pais": "Poland",
+    "codigo_iso": "PL",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J185",
+    "pais": "Puerto Rico",
+    "codigo_iso": "PR",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J186",
+    "pais": "Portugal",
+    "codigo_iso": "PT",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J187",
+    "pais": "Paraguay",
+    "codigo_iso": "PY",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J188",
+    "pais": "Palestine, State of",
+    "codigo_iso": "PS",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J189",
+    "pais": "French Polynesia",
+    "codigo_iso": "PF",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J190",
+    "pais": "Qatar",
+    "codigo_iso": "QA",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J191",
+    "pais": "Réunion",
+    "codigo_iso": "RE",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J192",
+    "pais": "Romania",
+    "codigo_iso": "RO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J193",
+    "pais": "Russian Federation",
+    "codigo_iso": "RU",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J194",
+    "pais": "Rwanda",
+    "codigo_iso": "RW",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J195",
+    "pais": "Saudi Arabia",
+    "codigo_iso": "SA",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J196",
+    "pais": "Sudan",
+    "codigo_iso": "SD",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J197",
+    "pais": "Senegal",
+    "codigo_iso": "SN",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J198",
+    "pais": "Singapore",
+    "codigo_iso": "SG",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J199",
+    "pais": "South Georgia and the South Sandwich Islands",
+    "codigo_iso": "GS",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J200",
+    "pais": "Saint Helena, Ascension and Tristan da Cunha",
+    "codigo_iso": "SH",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J201",
+    "pais": "Svalbard and Jan Mayen",
+    "codigo_iso": "SJ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J202",
+    "pais": "Solomon Islands",
+    "codigo_iso": "SB",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J203",
+    "pais": "Sierra Leone",
+    "codigo_iso": "SL",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J204",
+    "pais": "El Salvador",
+    "codigo_iso": "SV",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J205",
+    "pais": "San Marino",
+    "codigo_iso": "SM",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J206",
+    "pais": "Somalia",
+    "codigo_iso": "SO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J207",
+    "pais": "Saint Pierre and Miquelon",
+    "codigo_iso": "PM",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J208",
+    "pais": "Serbia",
+    "codigo_iso": "RS",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J209",
+    "pais": "South Sudan",
+    "codigo_iso": "SS",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J210",
+    "pais": "Sao Tome and Principe",
+    "codigo_iso": "ST",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J211",
+    "pais": "Suriname",
+    "codigo_iso": "SR",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J212",
+    "pais": "Slovakia",
+    "codigo_iso": "SK",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J213",
+    "pais": "Slovenia",
+    "codigo_iso": "SI",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J214",
+    "pais": "Sweden",
+    "codigo_iso": "SE",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J215",
+    "pais": "Eswatini",
+    "codigo_iso": "SZ",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J216",
+    "pais": "Sint Maarten (Dutch part)",
+    "codigo_iso": "SX",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J217",
+    "pais": "Seychelles",
+    "codigo_iso": "SC",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J218",
+    "pais": "Syrian Arab Republic",
+    "codigo_iso": "SY",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J219",
+    "pais": "Turks and Caicos Islands",
+    "codigo_iso": "TC",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J220",
+    "pais": "Chad",
+    "codigo_iso": "TD",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J221",
+    "pais": "Togo",
+    "codigo_iso": "TG",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J222",
+    "pais": "Thailand",
+    "codigo_iso": "TH",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J223",
+    "pais": "Tajikistan",
+    "codigo_iso": "TJ",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J224",
+    "pais": "Tokelau",
+    "codigo_iso": "TK",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J225",
+    "pais": "Turkmenistan",
+    "codigo_iso": "TM",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J226",
+    "pais": "Timor-Leste",
+    "codigo_iso": "TL",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J227",
+    "pais": "Tonga",
+    "codigo_iso": "TO",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J228",
+    "pais": "Trinidad and Tobago",
+    "codigo_iso": "TT",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J229",
+    "pais": "Tunisia",
+    "codigo_iso": "TN",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J230",
+    "pais": "Türkiye",
+    "codigo_iso": "TR",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J231",
+    "pais": "Tuvalu",
+    "codigo_iso": "TV",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J232",
+    "pais": "Taiwan, Province of China",
+    "codigo_iso": "TW",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J233",
+    "pais": "Tanzania, United Republic of",
+    "codigo_iso": "TZ",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J234",
+    "pais": "Uganda",
+    "codigo_iso": "UG",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J235",
+    "pais": "Ukraine",
+    "codigo_iso": "UA",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J236",
+    "pais": "United States Minor Outlying Islands",
+    "codigo_iso": "UM",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J237",
+    "pais": "Uzbekistan",
+    "codigo_iso": "UZ",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J238",
+    "pais": "Holy See (Vatican City State)",
+    "codigo_iso": "VA",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J239",
+    "pais": "Saint Vincent and the Grenadines",
+    "codigo_iso": "VC",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J240",
+    "pais": "Virgin Islands, British",
+    "codigo_iso": "VG",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J241",
+    "pais": "Virgin Islands, U.S.",
+    "codigo_iso": "VI",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J242",
+    "pais": "Viet Nam",
+    "codigo_iso": "VN",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J243",
+    "pais": "Vanuatu",
+    "codigo_iso": "VU",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J244",
+    "pais": "Wallis and Futuna",
+    "codigo_iso": "WF",
+    "nivel_riesgo": "low"
+  },
+  {
+    "id": "J245",
+    "pais": "Samoa",
+    "codigo_iso": "WS",
+    "nivel_riesgo": "blacklist"
+  },
+  {
+    "id": "J246",
+    "pais": "Yemen",
+    "codigo_iso": "YE",
+    "nivel_riesgo": "high"
+  },
+  {
+    "id": "J247",
+    "pais": "South Africa",
+    "codigo_iso": "ZA",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J248",
+    "pais": "Zambia",
+    "codigo_iso": "ZM",
+    "nivel_riesgo": "medium"
+  },
+  {
+    "id": "J249",
+    "pais": "Zimbabwe",
+    "codigo_iso": "ZW",
+    "nivel_riesgo": "medium"
+  }
+]

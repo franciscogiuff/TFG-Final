@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python generate_data.py)",
+      "Bash(docker exec poc_backend *)",
+      "Bash(docker exec poc_frontend *)",
+      "Bash(curl -s http://localhost:8000/api/historial)",
+      "Bash(python -m json.tool)",
+      "Bash(SEED_SIZE=large LARGE_NUM_CHAINS=200 python data/build_synthetic_data.py)"
+    ]
+  }
+}

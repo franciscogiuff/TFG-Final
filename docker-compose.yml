@@ -1,0 +1,118 @@
+services:
+  neo4j:
+    image: neo4j:5-community
+    container_name: poc_neo4j_v2
+  
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: ${NEO4J_USER}/${NEO4J_PASSWORD}
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_dbms_security_procedures_unrestricted: "apoc.*"
+      NEO4J_dbms_memory_heap_initial__size: "512m"
+      NEO4J_dbms_memory_heap_max__size: "1G"
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    healthcheck:
+      test: ["CMD", "cypher-shell", "-u", "${NEO4J_USER}", "-p", "${NEO4J_PASSWORD}", "RETURN 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+
+  seed:
+    build: ./backend
+    container_name: poc_seed
+    working_dir: /app
+    environment:
+      NEO4J_URI: ${NEO4J_URI}
+      NEO4J_USER: ${NEO4J_USER}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
+      MYSQL_HOST: ${MYSQL_HOST}
+      MYSQL_PORT: ${MYSQL_PORT}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      BULK_PERSONAS_MAX: ${BULK_PERSONAS_MAX:-10000}
+      BULK_EMPRESAS_MAX: ${BULK_EMPRESAS_MAX:-10000}
+      SEED_SIZE: ${SEED_SIZE:-small}
+      LARGE_NUM_CHAINS: ${LARGE_NUM_CHAINS:-100}
+      LARGE_BRANCHING: ${LARGE_BRANCHING:-4}
+      LARGE_DEPTH: ${LARGE_DEPTH:-4}
+      LARGE_SANCTION_RATE: ${LARGE_SANCTION_RATE:-0.15}
+      LARGE_BULK_SANCTIONS: ${LARGE_BULK_SANCTIONS:-0}
+    volumes:
+      - ./data:/app/data
+      - ./backend:/app
+      - ./scripts:/app/scripts
+    depends_on:
+      mysql:
+        condition: service_healthy
+      neo4j:
+        condition: service_healthy
+    command: ["sh", "-c", "python /app/data/build_synthetic_data.py && python /app/seed/run_all.py"]
+    restart: "no"
+
+  mysql:
+    image: mysql:8.0
+    container_name: poc_mysql_v2
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "${MYSQL_USER}", "-p${MYSQL_PASSWORD}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    container_name: poc_backend_v2
+    ports:
+      - "8000:8000"
+    environment:
+      NEO4J_URI: ${NEO4J_URI}
+      NEO4J_USER: ${NEO4J_USER}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
+      MYSQL_HOST: ${MYSQL_HOST}
+      MYSQL_PORT: ${MYSQL_PORT}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      FRONTEND_URL: ${FRONTEND_URL}
+    volumes:
+      - ./data:/app/data
+      - ./backend:/app
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+      neo4j:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+
+  frontend:
+    build: ./frontend
+    container_name: poc_frontend_v2
+    ports:
+      - "3000:3000"
+    environment:
+      VITE_BACKEND_URL: ${BACKEND_URL}
+    volumes:
+      - ./frontend/src:/app/src
+    depends_on:
+      - backend
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
+  mysql_data:
